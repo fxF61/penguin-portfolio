@@ -4,7 +4,7 @@ description: "An assumed-breach two-forest AD box: ESC13 group-linked issuance, 
 date: 2026-11-23
 platform: "Hack The Box"
 os: "Windows"
-difficulty: "Hard"
+difficulty: "Insane"
 techniques: ["Assumed breach", "BloodHound", "RustHound", "ADCS ESC13", "Ligolo-ng pivoting", "Cross-forest trust abuse", "Group scope modification", "gMSA password read", "JEA bypass", "Kerberos altservice", "RBCD", "MSSQL xp_cmdshell", "SeImpersonatePrivilege", "GodPotato", "DCSync", "ADCS ESC4", "ADCS ESC1", "PKINIT"]
 tags: ["active-directory", "adcs", "forest-trust", "gmsa", "jea", "rbcd", "mssql"]
 cover: ../../assets/images/pingpong.png
