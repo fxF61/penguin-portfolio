@@ -47,7 +47,15 @@
   font-family: var(--font-display); font-size: var(--step-1);
 }
 
-.prose img { border-radius: var(--radius-s); border: var(--hairline); }
+/* Screenshots break out wider than the text measure, centered, with a
+   viewport guard so they never overflow on narrow screens. */
+.prose img {
+  border-radius: var(--radius-s);
+  border: var(--hairline);
+  width: min(52rem, 90vw);
+  max-width: none;
+  margin-block: var(--space-s);
+}
 
 /* tables — recon output, port lists */
 .prose table { width: 100%; border-collapse: collapse; font-size: var(--step--1); }
