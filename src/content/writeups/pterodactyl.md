@@ -3,7 +3,7 @@ title: "Pterodactyl"
 description: "The Pterodactyl target was fully compromised, resulting in root-level access. The attack chain began with web enumeration and virtual host discovery, progressed through a known…"
 date: 2026-02-09
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb", "active"]
 cover: ../../assets/images/pterodactyl.png

@@ -3,7 +3,7 @@ title: "Silentium"
 description: "The attack chain involves exploiting two critical vulnerabilities in Flowise (an AI workflow platform) to gain initial access, escaping a Docker container using leaked…"
 date: 2026-04-12
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb", "active"]
 cover: ../../assets/images/silentium-htb.png

@@ -3,7 +3,7 @@ title: "Interpreter"
 description: "This report documents the successful penetration test of the Interpreter HTB machine. Critical vulnerabilities were identified that allowed for complete system compromise, from…"
 date: 2026-02-09
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb", "active"]
 cover: ../../assets/images/interpreter-htb.png

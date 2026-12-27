@@ -6,11 +6,14 @@ import Lily from '../components/Lily.astro';
 // cert badges (raster → optimized); pro-lab logos are SVG (imported as URLs)
 import cptsImg from '../assets/images/certs/cert-cpts.png';
 import crtoImg from '../assets/images/certs/cert-crto.png';
+import oscpUrl from '../assets/images/certs/cert-oscp.svg?url';
 import zephyrUrl from '../assets/images/certs/prolab-zephyr.svg?url';
 import offshoreUrl from '../assets/images/certs/prolab-offshore.svg?url';
 import danteUrl from '../assets/images/certs/prolab-dante.svg?url';
 
-const certs = [
+// `img` = raster (optimized via <Image>), `url` = SVG (served as-is)
+const certs: { label: string; img?: ImageMetadata; url?: string }[] = [
+  { url: oscpUrl, label: 'OSCP+' },
   { img: cptsImg, label: 'HTB CPTS' },
   { img: crtoImg, label: 'CRTO' },
 ];
@@ -80,7 +83,9 @@ const skills = {
         <ul class="badge-grid" role="list">
           {certs.map((c) => (
             <li class="badge">
-              <Image class="badge__img" src={c.img} width={220} alt={c.label} />
+              {c.img
+                ? <Image class="badge__img" src={c.img} width={220} alt={c.label} />
+                : <img class="badge__img" src={c.url} alt={c.label} loading="lazy" decoding="async" />}
               <span class="badge__label">{c.label}</span>
             </li>
           ))}

@@ -3,7 +3,7 @@ title: "Craft"
 description: "Full compromise of the Craft machine was achieved through a chain of misconfigurations starting with a Gogs git repository exposed on a subdomain. Sensitive credentials were…"
 date: 2026-05-04
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb"]
 cover: ../../assets/images/crafty-htb.png

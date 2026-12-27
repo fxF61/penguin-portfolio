@@ -3,7 +3,7 @@ title: "WingData"
 description: "This report documents the successful penetration test of the WingData HTB machineIidentified critical vulnerabilities that allowed for complete system compromise, from initial…"
 date: 2026-02-09
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb", "active"]
 cover: ../../assets/images/wingdata-htb.png

@@ -3,7 +3,7 @@ title: "Trick"
 description: "Start with Nmap scan to find the open ports"
 date: 2026-02-09
 platform: "Hack The Box"
-os: "Windows"
+os: "Linux"
 difficulty: "Medium"
 tags: ["walkthrough", "htb"]
 cover: ../../assets/images/Trick.png
