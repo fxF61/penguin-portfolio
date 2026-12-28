@@ -27,11 +27,11 @@ interface Props {
 
 const {
   title,
-  description = 'Writeups and notes on Active Directory, Hack The Box and CTFs — by penguin.',
+  description = 'Writeups and notes on Active Directory, Hack The Box and CTFs by penguin.',
   intensity = 'atmosphere',
   topVeil = false,
 } = Astro.props;
-const fullTitle = title ? `${title} · penguin` : 'penguin — writeups & notes';
+const fullTitle = title ? `${title} · penguin` : 'penguin writeups & notes';
 ---
 <!doctype html>
 <html lang="en" data-intensity={intensity}>
